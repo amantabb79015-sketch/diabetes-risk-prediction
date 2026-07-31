@@ -1,0 +1,5 @@
+Pregnancies,Glucose,BloodPressure,SkinThickness,Insulin,BMI,DiabetesPedigreeFunction,Age,Prediction,Confidence (%),Timestamp
+0,120.0,70.0,20.0,79.0,25.0,0.5,25,Low Risk,89.31,2026-07-26 19:33:00
+0,0.0,0.0,0.0,0.0,0.0,0.0,25,Low Risk,99.98,2026-07-26 19:33:36
+0,0.0,0.0,0.0,0.0,0.0,0.0,29,Low Risk,99.98,2026-07-26 19:33:47
+1,1.0,1.0,1.0,1.0,1.0,1.0,29,Low Risk,99.95,2026-07-26 19:34:16
