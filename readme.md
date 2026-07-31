@@ -31,4 +31,5 @@ If you downloaded this project as a ZIP file, extract the folder on your compute
    ```bash
    pip install -r requirements.txt
 3. **Run the Streamlit application:**
+   ```bash
    streamlit run app.py
